@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Professional Image Gallery</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>🌿Image Gallery</h1>
+
+    <input type="text" id="search" placeholder="Search images...">
+</header>
+
+<div class="container">
+
+    <!-- LEFT SIDEBAR -->
+    <aside class="sidebar">
+        <h2>Categories</h2>
+
+        <button onclick="filter('all')">All</button>
+        <button onclick="filter('nature')">Nature</button>
+        <button onclick="filter('animals')">Animals</button>
+        <button onclick="filter('cars')">Cars</button>
+        <button onclick="filter('sports')">Sports</button>
+        <button onclick="filter('tech')">Technology</button>
+        <button onclick="filter('travel')">Travel</button>
+        <button onclick="filter('food')">Food</button>
+        <button onclick="filter('flowers')">Flowers</button>
+    </aside>
+
+    <!-- MAIN GALLERY -->
+    <main class="gallery">
+
+        <!-- NATURE -->
+        <img src="free-nature-images.jpg" data-category="nature">
+        <img src="istockphoto-1550071750-612x612.jpg" data-category="nature">
+        <img src="leaf.jpeg" data-category="nature">
+        <img src="wonder.jpg" data-category="nature">
+
+        <!-- ANIMALS -->
+        <img src="download (1).jpeg" data-category="animals">
+        <img src="download.jpeg" data-category="animals">
+        <img src="final_animals-homeschooling_credit-alamy.webp" data-category="animals">
+        <img src="images.jpeg" data-category="animals">
+
+        <!-- CARS -->
+        <img src="download (2).jpeg" data-category="cars">
+        <img src="download (3).jpeg" data-category="cars">
+        <img src="images (1).jpeg" data-category="cars">
+        <img src="images (2).jpeg" data-category="cars">
+
+        <!-- SPORTS -->
+        <img src="sports-that-increase-longevity.jpg" data-category="sports">
+        <img src="download (4).jpeg" data-category="sports">
+        <img src="images (3).jpeg" data-category="sports">
+        <img src="images (4).jpeg" data-category="sports">
+
+        <!-- TECH -->
+        <img src="download (5).jpeg" data-category="tech">
+        <img src="download (6).jpeg" data-category="tech">
+        <img src="download (7).jpeg" data-category="tech">
+        <img src="images (5).jpeg" data-category="tech">
+
+        <!-- TRAVEL -->
+        <img src="download (8).jpeg" data-category="travel">
+        <img src="download (9).jpeg" data-category="travel">
+        <img src="download (10).jpeg" data-category="travel">
+        <img src="download (11).jpeg" data-category="travel">
+
+        <!-- FOOD -->
+        <img src="download (12).jpeg" data-category="food">
+        <img src="images (6).jpeg" data-category="food">
+        <img src="images (7).jpeg" data-category="food">
+        <img src="download (15).jpeg" data-category="food">
+        
+        
+       
+
+        <!-- FLOWERS -->
+        <img src="download (13).jpeg" data-category="flowers">
+        <img src="download (14).jpeg" data-category="flowers">
+        <img src="images (8).jpeg" data-category="flowers">
+        <img src="images (9).jpeg" data-category="flowers">
+        
+
+    </main>
+
+</div>
+
+<!-- LIGHTBOX -->
+<div id="lightbox">
+    <span id="close">&times;</span>
+    <img id="lightbox-img">
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
